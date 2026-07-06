@@ -1,0 +1,14 @@
+{
+  "name": "animepahe-cf-bypass",
+  "version": "1.0.0",
+  "description": "Standalone guide and boilerplate to scrape AnimePahe and bypass Cloudflare via CDP session sharing.",
+  "type": "module",
+  "main": "test.mjs",
+  "scripts": {
+    "refresh": "node refresher.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.40.0"
+  }
+}
